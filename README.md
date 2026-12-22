@@ -80,7 +80,7 @@ Feed fixed at 100 kmol/h, 50 mol% benzene. Decision variables: reflux ratio R an
 
 The recovery constraint is necessary. Without it, the optimizer can take a tiny distillate stream, which is trivially pure and cheap but discards most of the benzene.
 
-SLSQP from 4 random starting points all converged to the same point, and a 126 × 126 grid search agreed to within 1 kW.
+SLSQP from 10 random starting points all converged to the same point, and a 126 × 126 grid search agreed to within 1 kW.
 
 | | Surrogate | Aspen |
 |---|---|---|
