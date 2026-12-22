@@ -72,8 +72,7 @@ Trained on reflux ratio < 3.2 (680 cases) and tested on reflux ratio ≥ 3.2 (32
 | Neural network (+ boilup for duty) | 0.9999 | 2.3 | 0.9935 | 0.048 |
 
 Tree-based models cannot predict outside the range they were trained on, so their predictions flatten at the edge. The neural network kept tracking Aspen for both outputs.
-
-![Parity plots](figures/fig_parity.png)
+![Parity plots](fig_parity.png)
 
 ### Optimization
 
@@ -103,8 +102,7 @@ Further Aspen runs at D = 47.98 kmol/h located the true boundary:
 | 1.750 | 1136.2 | 0.99017 | 0.9502 |
 
 The smallest tested reflux ratio that satisfies both constraints in Aspen is R = 1.744, with a duty of 1,133.8 kW. The surrogate's optimum was therefore about 0.005 low in reflux ratio and about 2 kW (0.2%) low in duty. A linear interpolation between the earlier Aspen points predicted R of about 1.745 and about 1,134 kW, which agrees with the Aspen result.
-
-![Surrogate vs Aspen](figures/fig_optimum_vs_aspen.png)
+![Surrogate vs Aspen](fig_optimum_vs_aspen.png)
 
 For a real design, add a safety margin (for example, target xD ≥ 0.9905) rather than operating exactly on the limit.
 
